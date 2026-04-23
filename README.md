@@ -2,14 +2,14 @@
 
 🎓 Formado em **Análise e Desenvolvimento de Sistemas**  
 🔐 Pós-graduação em **Segurança Cibernética**  
-📊 Focado em **Ciência de Dados e Inteligência Artificial**  
-🚀 Em busca da primeira oportunidade como **Analista de Dados Júnior**
+📊 Focado em **Ciência de Dados, Inteligência Artificial e Ecossitema Salesforce**  
+🚀 Em busca da primeira oportunidade como **Salesforce Administrator Junior**
 
 ---
 
 ## 🛠️ Tecnologias que estudo
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Data Science](https://img.shields.io/badge/Data%20Science-FF6F00?style=flat&logo=google-analytics&logoColor=white)
 
