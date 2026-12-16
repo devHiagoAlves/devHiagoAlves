@@ -1,27 +1,35 @@
-name: Generate Snake
+name: Generate contribution snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # roda todo dia
-  workflow_dispatch:       # permite rodar manualmente
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Checkout
-        uses: actions/checkout@v2
-
-      - name: Generate Snake
-        uses: Platane/snk@master
+      - name: Generate snake animation
+        uses: Platane/snk@v3
         with:
-          github_user_name: devHiagoAlves
-          outputs: dist/snake.svg
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push Snake
-        uses: EndBug/add-and-commit@v9
-        with:
-          author_name: github-actions
-          author_email: github-actions@github.com
-          message: "Generate Snake"
-          add: "dist/snake.svg"
+      - name: Publish SVGs to output branch
+        run: |
+          cd dist
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Generate contribution snake"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output
