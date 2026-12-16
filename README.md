@@ -19,7 +19,7 @@
 
 Sou o **Hiago Alves**, profissional em **transição de carreira** para a área de segurança da informação, com foco em me desenvolver como **Purple Team**.
 
-Trabalhei por cerca de **10 anos em ambiente hospitalar**, experiência que me deu disciplina com processos, atenção a detalhes e responsabilidade no tratamento de informações sensíveis. Hoje administro o sistema **Auvo** na **Enebras**, atuando com organização de rotinas, cadastros e acompanhamento de operações.
+Trabalhei por cerca de **10 anos em ambiente hospitalar**, experiência que me deu disciplina com processos, atenção a detalhes e responsabilidade no tratamento de informações sensíveis. Hoje atuo na administração de sistema de gestão de manutenção e chamados em ambiente hospitalar, com organização de rotinas, cadastros e acompanhamento de operações.
 
 Agora estou construindo minha base técnica em cibersegurança com estudos contínuos, prática em laboratórios e projetos próprios documentados aqui no GitHub.
 
