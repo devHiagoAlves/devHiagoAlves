@@ -40,7 +40,8 @@ Agora estou construindo minha base técnica em cibersegurança com estudos cont�
 | Projeto | Descrição | Tecnologias | Status |
 | --- | --- | --- | --- |
 | [🔍 scanner-portas](https://github.com/devHiagoAlves/scanner-portas) | Varredura TCP de portas de 1 a 1024 com threads, para estudo de redes e reconhecimento. | Python | ✅ Concluído (primeiro projeto) |
-| 📊 Analisador de logs | Identificar tentativas repetidas de login e IPs suspeitos em arquivos de log e gerar um relatório simples. | Python | 🔜 Em breve (ainda não iniciado) |
+| 📊 [RedAudit](https://github.com/devHiagoAlves/red-audit) | Analisador de logs de autenticação que conta tentativas de login que falharam por IP, ajudando a identificar comportamento suspeito de força bruta. | Python | 🚧 Em andamento, v1 publicada |
+| ☁️ AWS Security Baseline | Linha de base de segurança em uma conta AWS de estudos: MFA, IAM com permissão mínima, CloudTrail, GuardDuty, S3 privado, KMS e alerta de custo. | AWS | 🔜 Próximo projeto, ainda não iniciado |
 
 ## 🎓 Formação
 
