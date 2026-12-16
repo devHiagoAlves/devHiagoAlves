@@ -1,69 +1,71 @@
-# Olá, eu sou o Hiago Alves 👋
+<div align="center">
 
-Estudante de **Segurança Cibernética** em transição de carreira, com formação em Análise e Desenvolvimento de Sistemas e MBA em Segurança da Informação.
+# 🟣 Hiago Alves
 
-Meu foco atual é **Pentest e Red Team** — estou construindo base técnica sólida através de labs práticos, CTFs e projetos documentados publicamente.
+### Purple Team em formação
+
+![Purple Team](https://img.shields.io/badge/Purple_Team-em_formação-7C3AED?style=for-the-badge)
+![SOC](https://img.shields.io/badge/Foco-SOC_e_Blue_Team-2563EB?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+📍 São Paulo, SP · [Portfólio](https://devhiagoalves.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/hiago-alves)
+
+</div>
 
 ---
 
-## 🎯 Objetivo
+## 👋 Apresentação
 
-Ingressar na área de segurança ofensiva como estagiário ou júnior, trazendo na bagagem raciocínio analítico, disciplina com processos e uma formação acadêmica voltada à segurança desde a base.
+Sou o **Hiago Alves**, profissional em **transição de carreira** para a área de segurança da informação, com foco em me desenvolver como **Purple Team**.
 
----
+Trabalhei por cerca de **10 anos em ambiente hospitalar**, experiência que me deu disciplina com processos, atenção a detalhes e responsabilidade no tratamento de informações sensíveis. Hoje administro o sistema **Auvo** na **Enebras**, atuando com organização de rotinas, cadastros e acompanhamento de operações.
 
-## 🛠️ Tecnologias & Ferramentas
+Agora estou construindo minha base técnica em cibersegurança com estudos contínuos, prática em laboratórios e projetos próprios documentados aqui no GitHub.
+
+## 🎯 Foco atual
+
+- 🔵 **SOC e blue team:** monitoramento, leitura de logs e fundamentos de detecção.
+- 🔴 **Red team:** interesse em redes, varredura de portas e estudo de vulnerabilidades.
+- 🟣 **Purple team como ponte:** entender como um ataque acontece para defender melhor, e usar a visão de defesa para estudar ataque com mais contexto.
+
+## 📚 Estudando agora
+
+- 🛡️ **Hackers do Bem**, formação em cibersegurança.
+- ☁️ **Bootcamp DIO AWS Cibersegurança**, estudos em nuvem e segurança.
+- 🗓️ **Plano de estudos de 30 dias** voltado a SOC, com prática diária e registro do aprendizado.
+
+## 💻 Projetos
+
+| Projeto | Descrição | Tecnologias | Status |
+| --- | --- | --- | --- |
+| [🔍 scanner-portas](https://github.com/devHiagoAlves/scanner-portas) | Varredura TCP de portas de 1 a 1024 com threads, para estudo de redes e reconhecimento. | Python | ✅ Concluído (primeiro projeto) |
+| 📊 Analisador de logs | Identificar tentativas repetidas de login e IPs suspeitos em arquivos de log e gerar um relatório simples. | Python | 🔜 Em breve (ainda não iniciado) |
+
+## 🎓 Formação
+
+- **Análise e Desenvolvimento de Sistemas (ADS)**, Faculdade Descomplica, concluído em 2024.
+- **MBA em Segurança da Informação**, Faculdade Descomplica, concluído em 2025.
+- 📜 Certificados de segurança reunidos no meu [portfólio](https://devhiagoalves.github.io/portfolio/).
+
+## 🛠️ Ferramentas e estudos
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kali-linux&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Redes](https://img.shields.io/badge/Redes-fundamentos-0EA5E9?style=flat)
+![OWASP](https://img.shields.io/badge/OWASP-estudos-000000?style=flat&logo=owasp&logoColor=white)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-labs-212C42?style=flat&logo=tryhackme&logoColor=white)
 
-**Atualmente aprendendo:**
-- Fundamentos de redes (TCP/IP, HTTP/S, DNS)
-- Metodologias de pentest (OWASP, PTES)
-- Python para automação e segurança
-
----
-
-## 📂 Projetos em Construção
-
-| Projeto | Descrição | Status |
-|---|---|---|
-| 🔍 `audit-script` | Script Python para auditoria básica de sistemas Linux | 🔨 Em desenvolvimento |
-| 🚩 `ctf-writeups` | Soluções documentadas de desafios CTF (PicoCTF, CTFlearn) | 🔨 Em desenvolvimento |
-| 🔬 `lab-notes` | Anotações e relatórios dos labs práticos de pentest | 🔨 Em desenvolvimento |
-
-> Os repositórios serão publicados conforme os projetos evoluem.
-
----
-
-## 📚 Formação & Certificações
-
-- 🎓 Análise e Desenvolvimento de Sistemas
-- 🎓 MBA em Segurança da Informação
-- 📖 Cisco CyberOps Associate *(em andamento)*
-- 📖 Google Cybersecurity Certificate *(planejado)*
-- 
-
----
-
-## 🧩 Plataformas de Prática
-
-- **TryHackMe** — Labs de pentest e segurança ofensiva
-- **PicoCTF** — Desafios CTF para iniciantes e intermediários
-- **HackTheBox** — Máquinas vulneráveis para prática livre
-
----
+Estudo e pratico com **Python**, **Linux** e **fundamentos de redes**, além de conteúdos da **OWASP** e laboratórios no **TryHackMe**.
 
 ## 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hiago-alves/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dev.hiagoalves@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/hiago-alves](https://www.linkedin.com/in/hiago-alves)
+- 🌐 Portfólio: [devhiagoalves.github.io/portfolio](https://devhiagoalves.github.io/portfolio/)
+- 🐙 GitHub: [github.com/devHiagoAlves](https://github.com/devHiagoAlves)
 
----
+<div align="center">
 
-*"Em segurança, a prática documentada vale mais que o conhecimento guardado."*
+*Aprendendo um pouco todos os dias, com os pés no chão e o olhar na defesa.* 🟣
 
-![Visitantes](https://visitor-badge.laobi.icu/badge?page_id=hiagoalves.hiagoalves)
+</div>
