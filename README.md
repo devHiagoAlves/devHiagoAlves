@@ -69,3 +69,17 @@ Estudo e pratico com **Python**, **Linux** e **fundamentos de redes**, além de 
 *Aprendendo um pouco todos os dias, com os pés no chão e o olhar na defesa.* 🟣
 
 </div>
+
+---
+
+## 🐍 Contribuições
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devHiagoAlves/devHiagoAlves/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devHiagoAlves/devHiagoAlves/output/github-contribution-grid-snake.svg" />
+  <img alt="Cobrinha das contribuições do GitHub" src="https://raw.githubusercontent.com/devHiagoAlves/devHiagoAlves/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
