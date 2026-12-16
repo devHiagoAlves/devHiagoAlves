@@ -26,6 +26,7 @@ jobs:
 
       - name: Publish SVGs to output branch
         run: |
+          sudo chown -R $USER dist
           cd dist
           git init -b output
           git config user.name "github-actions[bot]"
