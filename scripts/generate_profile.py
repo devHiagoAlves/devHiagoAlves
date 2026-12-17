@@ -69,8 +69,8 @@ def header():
         y = 118 + i * 30
         logs += f"""
         <circle cx="646" cy="{y - 5}" r="4" fill="{color}"/>
-        <text x="662" y="{y}" font-size="13" fill="{MUTED}" font-family="monospace">{time}</text>
-        <text x="728" y="{y}" font-size="13" fill="{TEXT}" font-family="monospace">{event}</text>
+        <text x="660" y="{y}" font-size="12" fill="{MUTED}" font-family="monospace">{time}</text>
+        <text x="732" y="{y}" font-size="12" fill="{TEXT}" font-family="monospace">{event}</text>
         <text x="646" y="{y + 15}" font-size="11" fill="{color}" font-family="monospace">from {ip}</text>
         """
     body = f"""
@@ -78,11 +78,11 @@ def header():
     <rect y="42" width="900" height="16" fill="{PANEL}" opacity="0.92"/>
     {dots}
     <text x="122" y="37" font-size="15" fill="{MUTED}" font-family="monospace">hiago@purple-team:~/soc</text>
-    <rect x="742" y="16" width="128" height="28" rx="14" fill="none" stroke="{TEAL}"/>
-    <circle cx="762" cy="30" r="5" fill="{TEAL}">
+    <rect x="714" y="16" width="158" height="28" rx="14" fill="none" stroke="{TEAL}"/>
+    <circle cx="734" cy="30" r="5" fill="{TEAL}">
       <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="776" y="35" font-size="13" font-weight="700" fill="{TEAL}">MONITORANDO</text>
+    <text x="748" y="35" font-size="13" font-weight="700" fill="{TEAL}">MONITORANDO</text>
     <text x="48" y="132" font-size="54" font-weight="800" fill="{TEXT}">Hiago Alves</text>
     <rect x="50" y="150" width="210" height="5" rx="2.5" fill="url(#grad)"/>
     <text x="48" y="192" font-size="27" font-weight="700" fill="url(#grad)">Purple Team</text>
@@ -90,7 +90,7 @@ def header():
     <text x="48" y="226" font-size="17" fill="{MUTED}">ADS + MBA em Segurança da Informação</text>
     <rect x="48" y="248" width="540" height="44" rx="10" fill="{PANEL2}" stroke="{BORDER}"/>
     <text x="66" y="276" font-size="16" fill="{TEAL}" font-family="monospace">$ analisar_alerta --verificar --classificar</text>
-    <rect x="488" y="260" width="10" height="20" fill="{TEAL}">
+    <rect x="498" y="260" width="10" height="20" fill="{TEAL}">
       <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
     </rect>
     <rect x="622" y="76" width="248" height="216" rx="12" fill="{PANEL}" stroke="{BORDER}"/>
