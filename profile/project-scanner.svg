@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="212" viewBox="0 0 440 212" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7c3aed"/>
+    <stop offset="0.55" stop-color="#a371f7"/>
+    <stop offset="1" stop-color="#2dd4bf"/>
+  </linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#263041" stroke-width="0.6" opacity="0.45"/>
+  </pattern>
+</defs>
+<rect width="440" height="212" rx="14" fill="#0a0e14"/><rect width="440" height="212" rx="14" fill="url(#grid)"/><rect x="1" y="1" width="438" height="210" rx="14" fill="none" stroke="url(#grad)" stroke-width="1.6"/>
+    <rect x="24" y="22" width="58" height="58" rx="14" fill="#161c28" stroke="#58a6ff"/>
+    <text x="53" y="58" font-size="17" font-weight="800" text-anchor="middle"
+          fill="#58a6ff" font-family="monospace">&lt;/&gt;</text>
+    <text x="98" y="50" font-size="26" font-weight="800" fill="#e6edf3">scanner-portas</text>
+    <text x="98" y="76" font-size="15" fill="#8b949e">Varredura TCP de portas 1 a 1024</text>
+    <rect x="310" y="30" width="106" height="28" rx="14" fill="#161c28" stroke="#58a6ff"/>
+    <circle cx="325" cy="44" r="4" fill="#58a6ff"/>
+    <text x="336" y="49" font-size="13" font-weight="600" fill="#58a6ff">Concluído</text>
+    
+        <rect x="28" y="118" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="52" y="136" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">21</text>
+        
+        <rect x="84" y="118" width="48" height="26" rx="6" fill="#161c28" stroke="#3fb950"/>
+        <text x="108" y="136" font-size="12" text-anchor="middle"
+              fill="#3fb950" font-family="monospace">22</text>
+        
+        <rect x="140" y="118" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="164" y="136" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">23</text>
+        
+        <rect x="196" y="118" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="220" y="136" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">25</text>
+        
+        <rect x="252" y="118" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="276" y="136" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">53</text>
+        
+        <rect x="308" y="118" width="48" height="26" rx="6" fill="#161c28" stroke="#3fb950"/>
+        <text x="332" y="136" font-size="12" text-anchor="middle"
+              fill="#3fb950" font-family="monospace">80</text>
+        
+        <rect x="364" y="118" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="388" y="136" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">110</text>
+        
+        <rect x="28" y="152" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="52" y="170" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">135</text>
+        
+        <rect x="84" y="152" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="108" y="170" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">139</text>
+        
+        <rect x="140" y="152" width="48" height="26" rx="6" fill="#161c28" stroke="#3fb950"/>
+        <text x="164" y="170" font-size="12" text-anchor="middle"
+              fill="#3fb950" font-family="monospace">443</text>
+        
+        <rect x="196" y="152" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="220" y="170" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">445</text>
+        
+        <rect x="252" y="152" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="276" y="170" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">3306</text>
+        
+        <rect x="308" y="152" width="48" height="26" rx="6" fill="#161c28" stroke="#3fb950"/>
+        <text x="332" y="170" font-size="12" text-anchor="middle"
+              fill="#3fb950" font-family="monospace">3389</text>
+        
+        <rect x="364" y="152" width="48" height="26" rx="6" fill="#11161f" stroke="#263041"/>
+        <text x="388" y="170" font-size="12" text-anchor="middle"
+              fill="#8b949e" font-family="monospace">8080</text>
+        
+    </svg>

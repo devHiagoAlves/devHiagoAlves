@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="212" viewBox="0 0 440 212" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7c3aed"/>
+    <stop offset="0.55" stop-color="#a371f7"/>
+    <stop offset="1" stop-color="#2dd4bf"/>
+  </linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#263041" stroke-width="0.6" opacity="0.45"/>
+  </pattern>
+</defs>
+<rect width="440" height="212" rx="14" fill="#0a0e14"/><rect width="440" height="212" rx="14" fill="url(#grid)"/><rect x="1" y="1" width="438" height="210" rx="14" fill="none" stroke="url(#grad)" stroke-width="1.6"/>
+    <rect x="24" y="22" width="58" height="58" rx="14" fill="#161c28" stroke="#2dd4bf"/>
+    <text x="53" y="58" font-size="17" font-weight="800" text-anchor="middle"
+          fill="#2dd4bf" font-family="monospace">AWS</text>
+    <text x="98" y="50" font-size="26" font-weight="800" fill="#e6edf3">AWS Baseline</text>
+    <text x="98" y="76" font-size="15" fill="#8b949e">Segurança em conta AWS de estudos</text>
+    <rect x="326" y="30" width="90" height="28" rx="14" fill="#161c28" stroke="#2dd4bf"/>
+    <circle cx="341" cy="44" r="4" fill="#2dd4bf"/>
+    <text x="352" y="49" font-size="13" font-weight="600" fill="#2dd4bf">Próximo</text>
+    
+        <rect x="28" y="116" width="124" height="32" rx="8" fill="#161c28" stroke="#263041"/>
+        <circle cx="44" cy="132" r="5" fill="#2dd4bf"/>
+        <text x="56" y="137" font-size="13" font-weight="600" fill="#e6edf3">MFA</text>
+        
+        <rect x="164" y="116" width="124" height="32" rx="8" fill="#161c28" stroke="#263041"/>
+        <circle cx="180" cy="132" r="5" fill="#a371f7"/>
+        <text x="192" y="137" font-size="13" font-weight="600" fill="#e6edf3">IAM</text>
+        
+        <rect x="300" y="116" width="124" height="32" rx="8" fill="#161c28" stroke="#263041"/>
+        <circle cx="316" cy="132" r="5" fill="#58a6ff"/>
+        <text x="328" y="137" font-size="13" font-weight="600" fill="#e6edf3">CloudTrail</text>
+        
+        <rect x="28" y="158" width="124" height="32" rx="8" fill="#161c28" stroke="#263041"/>
+        <circle cx="44" cy="174" r="5" fill="#f85149"/>
+        <text x="56" y="179" font-size="13" font-weight="600" fill="#e6edf3">GuardDuty</text>
+        
+        <rect x="164" y="158" width="124" height="32" rx="8" fill="#161c28" stroke="#263041"/>
+        <circle cx="180" cy="174" r="5" fill="#d29922"/>
+        <text x="192" y="179" font-size="13" font-weight="600" fill="#e6edf3">S3 privado</text>
+        
+        <rect x="300" y="158" width="124" height="32" rx="8" fill="#161c28" stroke="#263041"/>
+        <circle cx="316" cy="174" r="5" fill="#3fb950"/>
+        <text x="328" y="179" font-size="13" font-weight="600" fill="#e6edf3">KMS</text>
+        
+    </svg>
